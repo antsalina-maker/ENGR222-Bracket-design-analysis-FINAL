@@ -1,0 +1,3 @@
+Design,Material,Area_mm2,Mass_kg,Force_N,Yield_MPa,Cost_USD,Rejection_Reason
+D,Aluminum,75,3.1,-500,276,40,Physically invalid value (required values must be positive)
+O,Aluminum,90,,9000,276,44,Missing required value
